@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+title: >-
+  Climate-Resilient Solar PV Siting in Bangladesh:
+  A Reproducible Multi-Criteria Decision Analysis using Python
+message: >-
+  If you use this software or methodology, please cite it
+  using the metadata below.
+type: software
+authors:
+  - given-names: Naimul
+    family-names: Islam
+    email: naimul.islam.bangladesh@gmail.com
+    affiliation: Independent Researcher, Dhaka, Bangladesh
+repository-code: 'https://github.com/<your-username>/solar-pv-mcda-bangladesh'
+abstract: >-
+  An open-source, fully reproducible Multi-Criteria Decision
+  Analysis (MCDA) framework for identifying climate-resilient
+  sites for utility-scale solar PV deployment in Bangladesh.
+  Integrates GADM administrative boundaries, SPARSSO flood
+  inundation zones, historical cyclone storm-track buffers,
+  OpenStreetMap road networks, and Global Solar Atlas PVOUT
+  data. Implemented entirely in Python (Geopandas, Shapely,
+  Rasterio); no proprietary GIS software required.
+keywords:
+  - solar PV siting
+  - multi-criteria decision analysis
+  - MCDA
+  - climate-resilient infrastructure
+  - geospatial analysis
+  - Bangladesh
+  - renewable energy
+  - reproducible research
+license: MIT
+preferred-citation:
+  type: unpublished
+  authors:
+    - given-names: Naimul
+      family-names: Islam
+  title: >-
+    Geospatial Optimization of Climate-Resilient Solar Power
+    Siting in Bangladesh: A Multi-Criteria Decision Analysis
+    using Python
+  year: 2026
+  notes: Manuscript in preparation
