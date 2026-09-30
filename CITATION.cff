@@ -11,7 +11,7 @@ authors:
     family-names: Islam
     email: naimul.islam.bangladesh@gmail.com
     affiliation: Independent Researcher, Dhaka, Bangladesh
-repository-code: 'https://github.com/<your-username>/solar-pv-mcda-bangladesh'
+repository-code: 'https://github.com/Naimul-islam-bd/solar-pv-mcda-bangladesh'
 abstract: >-
   An open-source, fully reproducible Multi-Criteria Decision
   Analysis (MCDA) framework for identifying climate-resilient
