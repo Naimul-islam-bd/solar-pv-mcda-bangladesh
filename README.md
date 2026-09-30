@@ -16,8 +16,10 @@ This repository implements an **open-source, fully reproducible Multi-Criteria D
 - **Administrative boundaries** — GADM v4.1 district-level polygons
 - **Flood hazard exclusion** — SPARSSO national flood inundation zones
 - **Cyclone hazard exclusion** — historical storm-track buffers covering major Bay of Bengal events
-- **Grid accessibility** — OpenStreetMap road network proximity buffers
+- **Road accessibility** — OpenStreetMap road network proximity buffers, used as a proxy for grid and construction access
 - **Solar resource quality** — Global Solar Atlas PVOUT raster (kWh/kWp/day)
+
+The MCDA is exclusion-based: hazard layers remove unsafe land, a road buffer keeps accessible land, and mean PVOUT is then sampled for each remaining site so candidates can be compared and ranked.
 
 All processing is performed in `EPSG:3106` (Bangladesh Transverse Mercator) using only **open-source Python tooling** — Geopandas, Shapely, Rasterio. No proprietary GIS software is required.
 
@@ -94,7 +96,7 @@ solar-pv-mcda-bangladesh/
 
 ```bash
 # Clone
-git clone https://github.com/<your-username>/solar-pv-mcda-bangladesh.git
+git clone https://github.com/Naimul-islam-bd/solar-pv-mcda-bangladesh.git
 cd solar-pv-mcda-bangladesh
 
 # Option A — pip (recommended for Linux/macOS with libgeos installed)
@@ -185,4 +187,4 @@ Code released under the [MIT License](LICENSE). Data layers retain their origina
 
 ## Acknowledgments
 
-This framework was developed independently as part of an active research portfolio on climate-resilient infrastructure in deltaic and coastal-vulnerable contexts. Data providers — GADM, SPARSSO, NOAA, OpenStreetMap contributors, and Global Solar Atlas — are gratefully acknowledged.
+Data providers — GADM, SPARSSO, NOAA, OpenStreetMap contributors, and Global Solar Atlas — are gratefully acknowledged.
